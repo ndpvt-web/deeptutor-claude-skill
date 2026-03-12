@@ -143,3 +143,12 @@ The original [DeepTutor](https://github.com/HKUDS/DeepTutor) project has its own
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) -- The original AI tutoring platform whose methodology this skill adapts
 - [HKU Data Science Lab](https://github.com/HKUDS) -- For their research on graph-enhanced RAG and adaptive tutoring
 - [NetworkX](https://networkx.org/) -- Graph library used for knowledge graph operations
+
+---
+
+## Keywords
+
+> *For the search engines and the curious humans who find things by typing random words*
+
+AI tutoring, knowledge graph tutoring, RAG tutor, adaptive learning AI, AI study assistant, intelligent tutoring system, graph-enhanced learning, research paper tutor, AI education tool, Claude Code tutor skill, deep learning tutor, study helper AI, academic AI assistant
+
